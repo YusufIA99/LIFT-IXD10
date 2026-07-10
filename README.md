@@ -6,12 +6,11 @@ LIFT is a voice-based AI facilitator for Problem-Based Learning (PBL) groups. It
 
 This study explores how a voice-based AI facilitator can support verbal participation in quiet Problem-Based Learning groups. Using Design Science Research, we developed and evaluated LIFT, a prototype that listens to group discussions, provides spoken facilitation, and visualises participation patterns.
 
-LIFT was tested with three PBL groups involving seven master's students and evaluated through thematic analysis of transcripts and debrief interviews. Findings show that participants accepted LIFT as a facilitator, valued its reflective summaries, and did not find participation visibility overly exposing. However, verbal interventions inviting quieter members were not fully tested. The study contributes design principles for future voice-based AI facilitation tools for collaboration.
 
 ## Features
 
 - **Live transcription** — audio from the group discussion is captured and transcribed.
-- **Spoken AI facilitation** — LIFT generates and speaks back reflective summaries and prompts, informed by the transcript, attendee count, and optional session context (uploaded documents).
+- **Spoken AI facilitation** — LIFT generates and speaks back reflective summaries and prompts, informed by the transcript, attendee count.
 - **Participation analytics** — visualises speaking patterns across the group to surface who has and hasn't been heard from.
 - **Voice preview** — lets facilitators preview available AI voices before a session.
 - **Multi-language support** — facilitation responses can be generated in different languages.
@@ -73,6 +72,4 @@ The client expects the API to be reachable at `http://localhost:3001`.
 | POST   | `/api/participant-insights`     | Generate participation analytics               |
 | POST   | `/api/voice-preview`            | Preview an AI voice                            |
 
-## Notes
 
-This repository contains the application code only. Study data (audio recordings, transcripts, and interview material from the evaluation) is not included for participant privacy.
